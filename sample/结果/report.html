@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>对账结果</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>
+body{font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:24px auto;max-width:1080px;padding:0 16px;color:#222}
+h1{font-size:22px}pre{background:#f6f7f9;padding:14px 16px;border-radius:8px;white-space:pre-wrap;font:inherit}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #e5e7eb;padding:8px 10px;text-align:left;white-space:nowrap}
+th{background:#f6f7f9}td:nth-child(4),td:nth-child(5),td:nth-child(6){text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><h1>对账结果</h1><pre>对上 6 笔，差异 7 笔
+  漏收 1 笔，影响 -88.00 元（系统有这笔，渠道没有）
+  漏退 1 笔，影响 20.00 元（系统有这笔，渠道没有）
+  多收 1 笔，影响 76.80 元（渠道有这笔，系统没有）
+  重复收款 1 笔，影响 45.00 元（同一张单在渠道走了不止一次）
+  金额不一致 1 笔，影响 -0.50 元（两边都有，金额不同）
+  重复记账 1 笔，影响 -199.00 元（同一张单在系统里记了不止一次）
+  跨日待确认 1 笔，影响 -66.00 元（只有一边有，但时间贴着零点，先和前后一天的账单对一下）
+  另有 1 行是渠道账单里重复出现的同一笔，已去掉，没有算两次
+系统合计 2,020.50，渠道合计 1,808.80，相差 -211.70 元
+差异明细加起来 -211.70 元，和相差的钱一致
+</pre><div class="t"><table><tr><th>差异</th><th>类型</th><th>单号</th><th>系统金额</th><th>渠道金额</th><th>影响</th><th>时间</th><th>渠道流水号</th><th>在哪一行</th></tr>
+<tr><td>漏收</td><td>收款</td><td>D20261225005</td><td>88.00</td><td></td><td>-88.00</td><td>2026-12-25 12:30:00</td><td></td><td>系统第 6 行 </td></tr>
+<tr><td>漏退</td><td>退款</td><td>T20261225002</td><td>20.00</td><td></td><td>20.00</td><td>2026-12-25 17:35:08</td><td></td><td>系统第 12 行 </td></tr>
+<tr><td>多收</td><td>收款</td><td>D20261225008</td><td></td><td>76.80</td><td>76.80</td><td>2026-12-25 18:09:14</td><td>4200000009</td><td>渠道第 9 行</td></tr>
+<tr><td>重复收款</td><td>收款</td><td>D20261225007</td><td></td><td>45.00</td><td>45.00</td><td>2026-12-25 15:48:33</td><td>4200000008</td><td>渠道第 8 行</td></tr>
+<tr><td>金额不一致</td><td>收款</td><td>D20261225004</td><td>35.50</td><td>35.00</td><td>-0.50</td><td>2026-12-25 11:18:44</td><td>4200000004</td><td>系统第 5 行 渠道第 5 行</td></tr>
+<tr><td>重复记账</td><td>收款</td><td>D20261225006</td><td>199.00</td><td></td><td>-199.00</td><td>2026-12-25 13:02:21</td><td></td><td>系统第 8 行 </td></tr>
+<tr><td>跨日待确认</td><td>收款</td><td>D20261225009</td><td>66.00</td><td></td><td>-66.00</td><td>2026-12-25 23:58:40</td><td></td><td>系统第 10 行 </td></tr>
+</table></div></body></html>
