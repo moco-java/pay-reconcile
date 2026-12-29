@@ -2,7 +2,7 @@
 
 把系统里的收退款流水和支付渠道的账单放在一起对，告诉你**差了多少钱、差在哪几笔**。
 
-数据全是编的，按普通电商来写。
+数据全是编的，按普通电商来写。代码和测试用 AI（Claude）辅助写成。
 
 ## 怎么跑
 
@@ -42,7 +42,9 @@ java -jar target/pay-reconcile.jar sample/系统流水.csv sample/渠道账单.c
 差异明细加起来 -211.70 元，和相差的钱一致
 ```
 
-明细在 `sample/结果/report.html`（浏览器打开）和 `diff.csv`（Excel 打开）。
+明细在 `sample/结果/report.html`（浏览器打开）和 `diff.csv`（Excel 打开）。网页长这样：
+
+![对账结果](截图.png)
 
 ## 几处容易做错的地方
 
